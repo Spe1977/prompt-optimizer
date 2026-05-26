@@ -1,0 +1,5 @@
+# local user configuration
+.claude/
+*.local.json
+.DS_Store
+*.tmp

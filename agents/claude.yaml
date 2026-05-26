@@ -1,0 +1,9 @@
+# Documentation-only metadata.
+# Claude Code does not consume agents/claude.yaml for activation. Real activation
+# happens through SKILL.md frontmatter and, when desired, a project CLAUDE.md directive.
+metadata:
+  documentation_only: true
+  display_name: "Prompt Optimizer"
+  short_description: "Turn rough prompts into engineered prompts"
+  activation_note: "Install under ~/.claude/skills/prompt-optimizer and rely on SKILL.md description matching or a CLAUDE.md directive."
+

@@ -1,0 +1,8 @@
+interface:
+  display_name: "Prompt Optimizer"
+  short_description: "Turn rough prompts into engineered prompts"
+  default_prompt: "Use $prompt-optimizer to turn my raw prompt into an engineered prompt using Role-Objective-Context-Constraints-Format; return only the optimized prompt in one fenced text block, in my input language."
+
+policy:
+  allow_implicit_invocation: true
+
